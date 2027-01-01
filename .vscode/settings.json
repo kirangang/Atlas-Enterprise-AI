@@ -1,3 +1,20 @@
 {
-  "python.terminal.useEnvFile": true
+  "python.terminal.useEnvFile": true,
+  "sqltools.connections": [
+    {
+      "pgOptions": {
+        "ssl": {
+          "rejectUnauthorized": true
+        }
+      },
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "dpg-dcrkogtckfvc73d6o3o0-a.ohio-postgres.render.com",
+      "port": 5432,
+      "driver": "PostgreSQL",
+      "name": "Render PostgreSQL",
+      "database": "atlas_ai_x92d",
+      "username": "atlas_user"
+    }
+  ]
 }
